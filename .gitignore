@@ -1,0 +1,10 @@
+# KiCad-generated files and directories.
+.history/
+*-backups/
+_autosave-*
+fp-info-cache
+~*.lck
+*.kicad_prl
+.mcp.json
+.DS_Store
+production/
